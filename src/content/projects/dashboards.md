@@ -15,3 +15,7 @@ Here's my dashboard: https://joshstein.io/yoga
 
 And then I did the same for my most-frequented surf spots:
 https://joshstein.io/surf
+
+... And then I did the same for events happening in Cape Town. A dashboard that
+aggregates from Luma, Quicket, Baxter, Artscape, Zeitz MOCCA, Kirstenbosch,
+Galileo, Antique and more! https://joshstein.io/events
