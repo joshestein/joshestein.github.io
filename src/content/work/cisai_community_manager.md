@@ -2,7 +2,7 @@
 company: "Cape Institute for Safe AI"
 role: "Community Manager"
 dateStart: "2026-08"
-dateEnd: "Current"
+dateEnd: "2026-11"
 ---
 
 I've started a new role as a community manager. This is the first non-technical
