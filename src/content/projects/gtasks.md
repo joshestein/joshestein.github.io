@@ -1,6 +1,6 @@
 ---
 title: "Google Tasks Raycast Sync"
-description: "TODOs synced to my phone"
+description: "TODOs synced to my phone."
 date: "Dec 2026"
 ---
 

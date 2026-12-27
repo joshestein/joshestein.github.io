@@ -1,6 +1,6 @@
 ---
 title: "GKeep Raycast Sync"
-description: "Fast notes synced to my phone"
+description: "Fast notes synced to my phone."
 date: "Nov 2026"
 ---
 
